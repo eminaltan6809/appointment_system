@@ -1,0 +1,19 @@
+1
+00:00:01,000 --> 00:00:04,000
+Doktor listesi görüntüleniyor.
+
+2
+00:00:04,500 --> 00:00:07,000
+Dr. House için randevu alınıyor.
+
+3
+00:00:07,500 --> 00:00:12,000
+Hasta bilgileri ve randevu saati giriliyor.
+
+4
+00:00:12,500 --> 00:00:15,000
+Randevu onaylanıyor.
+
+5
+00:00:15,500 --> 00:00:18,000
+Randevu başarıyla oluşturuldu.
